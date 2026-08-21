@@ -14,7 +14,7 @@ Currently, I'm focused on **Frontend Development** while expanding my skills tow
 * 💻 Focused on **Frontend Development**
 * 🌱 Expanding skills in **Full-Stack Development**
 * 🚀 Interested in **Entrepreneurship & Product Development**
-* 🔭 Working on **[ICT Golpo](https://ictgolpo.com)**, an HSC ICT learning platform, an HSC ICT learning platform
+* 🔭 Working on **[ICT Golpo](https://ictgolpo.com)**, an HSC ICT learning platform
 * 📚 Interested in Web Development, Software Engineering & Technology
 
 ---
