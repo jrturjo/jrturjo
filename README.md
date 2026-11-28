@@ -1,62 +1,74 @@
 # Hi, I'm Jeonta Roy Turjo 👋
 
-### CSE Student | Frontend Developer | Aspiring Full-Stack Developer 
+### Software Engineering Intern @ [M. F. Asia](https://metafour.com) | Final-semester CSE Student @ AIUB | Founder of [ICT Golpo](https://ictgolpo.com)
 
-I'm a Computer Science & Engineering student at **American International University-Bangladesh (AIUB)**, passionate about building clean, user-focused web applications and turning ideas into practical products.
-
-Currently, I'm focused on **Frontend Development** while expanding my skills toward **Full-Stack Development** and seeking opportunities to gain professional experience.
+I'm a final-semester Computer Science & Engineering student at **American International University-Bangladesh (AIUB)** with hands-on experience building and testing full-stack web applications, from user interfaces to databases. I'm the lead author of an **IEEE COMPAS 2026** conference paper, and I'm looking for an entry-level **software engineering** role where I can grow while delivering reliable, well-tested code.
 
 ---
 
 ## 🚀 About Me
 
-* 🎓 B.Sc. in Computer Science & Engineering at **AIUB**
-* 💻 Focused on **Frontend Development**
-* 🌱 Expanding skills in **Full-Stack Development**
-* 🚀 Interested in **Entrepreneurship & Product Development**
-* 🔭 Working on **[ICT Golpo](https://ictgolpo.com)**, an HSC ICT learning platform
-* 📚 Interested in Web Development, Software Engineering & Technology
+* 💼 **Software Engineering Intern** at **[M. F. Asia](https://metafour.com)** (Nov 2026 – Jan 2027): rotating across **QA**, **Operations** and **Development**
+* 🎓 B.Sc. in Computer Science & Engineering at **AIUB** (expected Jan 2027)
+* 📄 Lead author, **IEEE COMPAS 2026**: [Bridge Gene Discovery in *E. coli* Pangenome](https://jrturjo.me/paper.html)
+* 🔭 Founder of **[ICT Golpo](https://ictgolpo.com)**, an EdTech platform for HSC ICT students
+* 📍 Dhaka, Bangladesh
+
+---
+
+## 💼 Experience
+
+**Software Engineering Intern | [M. F. Asia](https://metafour.com)** (Nov 2026 – Jan 2027)
+* **QA:** Write and run test cases for new features and releases; report, track and re-verify bugs with developers.
+* **Operations:** Monitor deployed systems, resolve reported issues and maintain documentation.
+* **Development:** Support the development team on product features and take part in code reviews.
+
+**Founder | [ICT Golpo](https://ictgolpo.com)** (2026 – Present)
+* Founded an online platform offering recorded HSC ICT courses with notes, practice tests and weekly exams.
+* Lead product design and the front-end prototype for four user roles: student, tutor, coordinator and admin.
+
+---
+
+## 📄 Publication
+
+**J. R. Turjo**, S. Basak, S. A. Nupor, J. Chowdhury, K. Tanvir, and D. J. Gomes, "Bridge Gene Discovery in *E. coli* Pangenome Using Maximum Spanning Tree and Betweenness Centrality," in *2026 IEEE International Conference on Computing, Applications and Systems (COMPAS)*, Dhaka, Bangladesh, Oct. 2026. (Presented)
+
+[About the paper](https://jrturjo.me/paper.html) · [Paper](https://drive.google.com/file/d/17zjRcqcV1g2A0EAczCcagXHFjt8OuVKU/view?usp=sharing) · [Code](https://github.com/jrturjo/Bridge-Gene-Discovery-in-E.-coli-Pangenome-Using-Maximum-Spanning-Tree-and-Betweenness-Centrality-)
+
+---
+
+## 🧩 Featured Projects
+
+| Project | Stack | Links |
+| --- | --- | --- |
+| **Study Abroad Management System**: student & university registration, program applications, credit transfer and status tracking | HTML, CSS, JavaScript, PHP, MySQL | [Code](https://github.com/jrturjo/WT_SAMS-1) · [Live](https://wtsams.vercel.app) |
+| **Smart Traffic Management System**: YOLOv8 vehicle detection driving adaptive traffic-signal timing | Python, PyTorch, YOLOv8, OpenCV | [Code](https://github.com/jrturjo/Smart-Traffic-Management-System-Using-Machine-Learning) · [Demo](https://youtu.be/NFBWc_0LPJc) |
+| **House Expense Management System**: room-wise rent and shared expense calculator | Python, OOP, CLI | [Code](https://github.com/jrturjo/Home-Expense-Tracker) |
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Frontend
+### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
+  <img src="https://skillicons.dev/icons?i=cpp,cs,python,js,php" />
 </p>
 
-### Backend & Database
+### Web & Database
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase" />
-</p>
-
-### Programming & Frameworks
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,python,flutter,fastapi" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,mysql" />
 </p>
 
 ### Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,notion" />
 </p>
 
----
-
-## 📈 Currently Learning
-
-* Advanced JavaScript
-* React.js
-* Full-Stack Web Development
-* REST APIs
-* Database Design
-* Software Engineering
-* System Design
-* Git & GitHub
+**Testing:** Manual Testing · Test Case Design · Bug Tracking  
+**Project Management:** Jira · Trello · Notion
 
 ---
 
